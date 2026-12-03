@@ -673,6 +673,20 @@
     grid-template-columns: 1fr
   }
 
+  .embed {
+    position: relative;
+    aspect-ratio: 16 / 10;
+  }
+
+  .embed iframe {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    border: 0;
+    border-radius: 3px;
+  }
+
   @media(max-width:760px) {
     .gallery.two {
       grid-template-columns: 1fr
@@ -915,7 +929,7 @@
   <section class="project">
     <div class="wrap">
       <div class="head">
-        <div class="idx"><span class="bar-i"></span> <b>01</b> / 02 &nbsp;·&nbsp; Business intelligence · Operations
+        <div class="idx"><span class="bar-i"></span> <b>01</b> / 03 &nbsp;·&nbsp; Business intelligence · Operations
         </div>
         <p class="eyebrow">Power BI <span class="sep">·</span> Staffing optimiser <span class="sep">·</span> Live</p>
         <h2>A staffing optimiser for café managers</h2>
@@ -999,7 +1013,7 @@
   <section class="project">
     <div class="wrap">
       <div class="head">
-        <div class="idx"><span class="bar-i"></span> <b>02</b> / 02 &nbsp;·&nbsp; Business intelligence · Live dashboard
+        <div class="idx"><span class="bar-i"></span> <b>02</b> / 03 &nbsp;·&nbsp; Business intelligence · Live dashboard
         </div>
         <p class="eyebrow">Looker Studio <span class="sep">·</span> Interactive <span class="sep">·</span> Live</p>
         <h2>Where is the real opportunity in global startups?</h2>
@@ -1102,6 +1116,73 @@
       <div class="srcline">
         <span class="datalab">Global startup ecosystem dataset (through 2013) &nbsp;·&nbsp; Built in Looker
           Studio</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- DASHBOARD 3 — GLOBALCONNECT CASE (POWER BI, LIVE) -->
+  <section class="project">
+    <div class="wrap">
+      <div class="head">
+        <div class="idx"><span class="bar-i"></span> <b>03</b> / 03 &nbsp;·&nbsp; Business intelligence · Sales &amp; customers
+        </div>
+        <p class="eyebrow">Power BI <span class="sep">·</span> GlobalConnect case <span class="sep">·</span> Live</p>
+        <h2>Which customers to renew, and what to sell them next</h2>
+        <p class="deck">A two-part dashboard for GlobalConnect. It starts with the current state of the market: the
+          biggest segments, the best-selling products and the most valuable product in each segment. It then turns
+          that into a customer portfolio analysis, showing which contracts to renew first and which customers are
+          ready for an upsell.</p>
+      </div>
+
+      <div class="dash-cta">
+        <a class="ctabtn"
+          href="https://app.powerbi.com/view?r=eyJrIjoiZjJhYmRmMTQtZWU0Ny00Mjk3LWE2ODAtNGY2NGU3ODMxMmU0IiwidCI6Ijg0ODE5ZDcxLTk2OWQtNDNlMS1hM2YxLTZmZThhNzc2M2E5NCJ9"
+          target="_blank" rel="noopener">
+          <span class="livedot"></span> Open live dashboard
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M7 17 17 7M9 7h8v8" />
+          </svg>
+        </a>
+        <span class="dash-note">Opens the interactive report via Power BI Publish to web.</span>
+      </div>
+
+      <div class="grid2">
+        <div class="method">
+          <h3>The build</h3>
+          <p>Built in Power BI in two parts. The market view breaks sales down by segment and product, and ranks the
+            most valuable product in each segment. The portfolio view scores every customer on contract renewal and
+            upsell potential, and pairs each upsell candidate with a recommended product.</p>
+          <div class="tags" style="margin-top:18px">
+            <span class="tag">Power BI</span><span class="tag">market segmentation</span><span class="tag">customer
+              portfolio analysis</span><span class="tag">upsell targeting</span>
+          </div>
+        </div>
+        <div class="findings">
+          <h3>What it answers</h3>
+          <ul>
+            <li><b>Where the market is.</b> Which segment is biggest, which products sell the most, and which product
+              brings in the most value in each segment.</li>
+            <li><b>Who to renew first.</b> A prioritised list of customers with contracts up for renewal, so the sales
+              team knows where to start.</li>
+            <li><b>Who to upsell, and with what.</b> Customers ready for more, each matched to the product that fits
+              their segment best.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="gallery report">
+        <figure class="plate">
+          <div class="embed">
+            <iframe title="GlobalConnectCase" loading="lazy" allowfullscreen
+              src="https://app.powerbi.com/view?r=eyJrIjoiZjJhYmRmMTQtZWU0Ny00Mjk3LWE2ODAtNGY2NGU3ODMxMmU0IiwidCI6Ijg0ODE5ZDcxLTk2OWQtNDNlMS1hM2YxLTZmZThhNzc2M2E5NCJ9"></iframe>
+          </div>
+          <figcaption><b>GlobalConnect case</b> — market overview by segment and product, plus the renewal and
+            upsell portfolio analysis.</figcaption>
+        </figure>
+      </div>
+
+      <div class="srcline">
+        <span class="datalab">GlobalConnect sales and customer data &nbsp;·&nbsp; Built in Power BI</span>
       </div>
     </div>
   </section>
